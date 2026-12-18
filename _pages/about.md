@@ -27,11 +27,9 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am a first-year Ph.D. student in Electrical and Computer Engineering at [Boston University](https://www.bu.edu/), advised by Prof. [Wei-Lun (Harry) Chao](https://sites.google.com/view/wei-lun-harry-chao).
+I am a Ph.D. student in Electrical and Computer Engineering at [Boston University](https://www.bu.edu/), advised by Prof. [Wei-Lun (Harry) Chao](https://sites.google.com/view/wei-lun-harry-chao).
 
-My research interests lie in computer vision and machine learning, with a primary focus on applications in robotics.
-
-Previously, I received my M.S. and B.S. degrees in Computer Science and Engineering from [The Ohio State University](https://cse.osu.edu/).
+My research in robot learning builds on my background in computer vision and machine learning. I'm interested in building robots that learn reliably and become increasingly capable over time.
 <br>
 
 <div class="social inline-social">
