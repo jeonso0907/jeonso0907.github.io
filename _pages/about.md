@@ -31,7 +31,7 @@ I am a first-year Ph.D. student in Electrical and Computer Engineering at [Bosto
 
 Previously, I received my M.S. and B.S. degrees in Computer Science and Engineering from [The Ohio State University](https://cse.osu.edu/).
 
-My research in robot learning builds on my background in computer vision and machine learning. I'm interested in building robots that learn reliably and become increasingly capable over time.
+My research in <strong style="color: var(--global-theme-color)">robot learning</strong> builds on my background in computer vision and machine learning. I'm interested in building robots that <strong style="color: var(--global-theme-color)">learn reliably</strong> and become increasingly capable over time.
 <br>
 
 <div class="social inline-social">
